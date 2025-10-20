@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin+Condensed:wght@400;500;600;700&display=swap');
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: borden-box;
+}
+
+body {
+ background-color: #f4f0ea; 
+color: rgba(3, 51, 2, 0.838) ; /*cor do 
+ font-family: "cabin", sans-serif;
+ font-weight: 400;
+ }
+
+ /*estilo do cabeçalho */
+ header{
+padding: 2rem;
+background-color: #ab6750;
+text-align: center;
+
+ }
+
+ main {
+padding: 2rem;
+display: flex;
+flex-direction: column;
+gap: 1.5rem;
+ }
+ 
+ section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+ }
+
+ /*estilo usado para subtitulo*/
+   h2 { 
+      color: #331f19;
+      font-size: 1.2rem; /*usado para diminuir o tamanho da fonte */
+      
+   }
+
+   /*opção de estilizar um elemento por atributo ussase input[]*/
+   input[type="radio"], input[type="checkbox"] {
+      accent-color: #ccd595; /* estilizar a cor do botão*/
+   }
+
+/*estilizar a section 2*/
+   input[type="text"], input[text="passaword"], input[type="email"] {
+      width: 100%; /*largura dele*/
+      padding: 0.6rem; /*usado para criar espaços internos*/
+      border: 2px solid #ccd595; /*estilizar a borda*/
+      outline: none; /*retirar o destaque do quadrado*/
+      border-radius: 20px; /*deixar o quadrado redondo*/
+      background-color: transparent; /*deixar o fundo do quadrado transparente*/
+   }
+   /*estilizar peseudo-elemento o texto que fica dentro do input*/
+   input::placeholder {
+      color: #ccbba7;
+   }
+/*estilizar o menu suspenso*/
+   select {
+   cursor: pointer; /* serve para quando passar o mouse por cima ele mudar*/
+   background-color: #ccd595; /*mudar a cor do select*/
+   color:#331f19; /*mudar cor do texto*/
+   border-radius: 5px; /*arredondar a borda*/
+   border: none; /*tirar a marcar escura da bordar*/
+   }
+
+   img {
+   width: 5rem;/* alterar a altura da imagem*/
+   border-radius: 5px;
+   }
+
+   /*estilizar a tabela*/
+   table {
+      width: 100%;
+      border-collapse: collapse; /*fazer a borda normal*/
+   }
+   /*estilizar os th da tabela de pontuação*/
+   th {
+      background-color: #ccd595;
+      padding:1rem ; /*espaçamento das plavras*/
+   }
+
+   /*estilizar o corpo da tabela*/
+   td {
+      color: #331f19; /*cor do texto*/
+      padding: 1rem;
+      text-align: center; /*alinhar o texto*/
+   }
+
+   tfoot td {
+    background-color: #331f19;
+    color: #f4f0ea;
+   }
+
+   /*estilizar a lista de resposta*/
+   details {
+      background-color: #ccd595;
+      border-radius: 5px;
+      padding: 1rem;
+   }
+
+   /*estilizar o sammuray*/
+   summary {
+      color: #331f19;
+      cursor: pointer;
+   }
+
+   /*estilizar a lista*/
+   ol {
+      margin-left: 1.5rem; /*margem na esquerda*/
+   }
+
+   ol li {
+      padding: 0.2rem;
+   }
+
+   legend {
+      color: #331f19;
+   }
+
+   textarea {
+      background-color: #ccd595;
+      border-radius: 5px;
+   }
+
+   button {
+      background-color: #667121;
+      border: none;
+      border-radius: 5px;
+      border: 2px solid #ccd595
+      padding: 0.8rem;
+      cursor: pointer;
+   }
+
+   footer {
+      background-color: #331f19;
+      padding: 2rem;
+      text-align: center;
+
+   }
+
+
+   .paragrafo-footer {
+   color: #f4f0ea;
+   }
+
+   footer a {
+      text-decoration: none;
+      color: #ccd595;
+   }
